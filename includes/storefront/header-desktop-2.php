@@ -1,0 +1,26 @@
+<header class="sticky top-0 z-30 bg-surface-card border-b border-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between gap-6">
+        <a href="index.php" class="flex items-center shrink-0"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDdLPcag8QuyqWnftJVtWoBiVEMlV93khwNyHzAu1CFpErEAO_pYpbxfqgFLotY7dxqEl291l_dvOW-AuXIOEoUllTKuW0nNGjmCe3YlWyg94NzinbF14afJIEraE1BTex-aA1m8NZFtUYcxFRsOHnroeprXesL2PG6P3ylpT1laXzhbHj1T6KXeN5N6SdXaVhmPQTpDeOruls32JXz_qfp53-7uktAYkeu0vuFaBTwf6o9j1h-LijFIVSHBw" alt="RR Enterprises" class="h-12 w-auto object-contain rounded"></a>
+        <form action="shop.php" method="GET" role="search" class="relative flex-1 max-w-xl">
+          <div class="flex items-center bg-surface border border-outline-variant rounded-full px-4 py-1"><span class="material-symbols-outlined text-on-surface-variant text-[20px] mr-2" aria-hidden="true">search</span><input name="q" type="search" placeholder="Search badge, cap, belt, shoes, epaulettes..." class="w-full border-0 bg-transparent text-[14px] text-navy focus:ring-0 p-1.5"></div>
+        </form>
+        <div class="flex items-center gap-2 shrink-0">
+          <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-11 h-11 rounded-full bg-whatsapp text-on-whatsapp inline-flex items-center justify-center"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span></a>
+          <a href="wishlist.php" class="px-3 py-2 min-h-[44px] rounded-full text-navy hover:bg-surface inline-flex items-center gap-1.5 text-[13px] font-medium"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>Wishlist</a>
+          <a href="account.php" class="px-3 py-2 min-h-[44px] rounded-full text-navy hover:bg-surface inline-flex items-center gap-1.5 text-[13px] font-medium"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>Account</a>
+          <a href="cart.php" class="px-4 py-2 min-h-[44px] rounded-full bg-navy text-on-navy inline-flex items-center gap-1.5 text-[13px] font-semibold"><span class="material-symbols-outlined text-[20px] text-gold" aria-hidden="true">shopping_cart</span>Cart<span class="min-w-5 h-5 px-1 rounded-full bg-gold text-on-gold text-[11px] font-bold flex items-center justify-center tabular-nums">2</span></a>
+        </div>
+      </div>
+      <nav aria-label="Category Mega-Menu" class="bg-surface border-t border-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 flex items-center justify-between gap-2 text-[13px] font-title">
+          <a href="shop.php" class="inline-flex items-center gap-1.5 px-3 py-2.5 min-h-[44px] font-semibold text-navy hover:text-gold"><span class="material-symbols-outlined text-[18px] text-gold" aria-hidden="true">grid_view</span>Shop All</a>
+          <a href="category.php?slug=uniforms" class="px-2.5 py-2.5 min-h-[44px] inline-flex items-center text-navy hover:text-gold">Uniforms</a>
+          <a href="category.php?slug=caps-berets" class="px-2.5 py-2.5 min-h-[44px] inline-flex items-center text-navy hover:text-gold">Caps &amp; Berets</a>
+          <a href="category.php?slug=belts" class="px-2.5 py-2.5 min-h-[44px] inline-flex items-center text-navy hover:text-gold">Belts</a>
+          <a href="category.php?slug=epaulettes" class="px-2.5 py-2.5 min-h-[44px] inline-flex items-center text-navy hover:text-gold">Epaulettes &amp; Badges</a>
+          <a href="category.php?slug=shoes" class="px-2.5 py-2.5 min-h-[44px] inline-flex items-center text-navy hover:text-gold">Footwear</a>
+          <a href="shop.php?cat=accessories" class="px-2.5 py-2.5 min-h-[44px] inline-flex items-center text-navy hover:text-gold">Accessories</a>
+          <a href="contact.php?type=bulk-order" class="px-2.5 py-2.5 min-h-[44px] inline-flex items-center font-semibold text-navy hover:text-gold">Bulk Orders</a>
+        </div>
+      </nav>
+    </header>
